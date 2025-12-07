@@ -1,0 +1,389 @@
+.header {
+  background-color: #ffff;
+  box-shadow: none !important;
+  border-bottom: 1px solid var(--Secondary, #9ba5b7);
+}
+
+.logoImage {
+  cursor: pointer;
+}
+
+.sidebar {
+  border-right: 1px solid var(--Secondary, #9ba5b7);
+  padding-top: 1rem;
+  /* height: calc(100vh - 65px); */
+  /* height: 100vh */
+  height: 100%
+}
+
+.screenHeight {
+  height: calc(100vh - 65px);
+}
+
+.coverImageLogin {
+  height: 100%;
+  background: #eee;
+}
+
+.loginSection {
+  min-height: "100vh";
+  display: "flex";
+  flex-direction: "column";
+  align-items: "center";
+  justify-content: "center";
+}
+
+p {
+  color: #808080;
+  font-family: Montserrat;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 32px;
+  margin: 0;
+}
+
+.emailDiv {
+  margin-top: 2.25rem;
+  margin-bottom: 1rem;
+}
+
+.passwordDiv {
+  margin-bottom: 2.25rem;
+}
+
+.tabs {
+  color: var(--Primary, #545f71);
+  margin-bottom: 1rem;
+  border-bottom: none !important;
+}
+
+.inputLabels {
+  color: var(--Primary, #545f71);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: -0.28px;
+}
+
+.primaryButton {
+  padding: 16px 146px;
+  border-radius: 6px;
+}
+
+.forgetPasswordLink {
+  color: #000;
+  font-family: Montserrat;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  cursor: pointer;
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+.addBtn,
+.addBtn:hover {
+  width: 196px;
+  height: 47px;
+  gap: 10px;
+  border-radius: 6px;
+  background: #6c8372;
+}
+
+.globalSpacing {
+  padding: 2rem;
+}
+
+.genderDiv {
+  margin: 1rem 0 2rem 0;
+}
+
+.genderBtnDiv {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.genderBtn {
+  color: #000 !important;
+  display: flex !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  width: 201px;
+  height: 48px;
+  padding: 12px;
+  gap: 12px;
+  border-radius: 6px !important;
+  border: 1px solid #d3d3d3 !important;
+  background: var(--White, #fff) !important;
+  /* border-radius: 6px;
+  border: 1px solid var(--Primary, #545F71);
+  background: var(--White, #FFF); */
+  margin-right: 1.4rem !important;
+}
+
+.activeGenderBtn {
+  color: var(--Primary, #545f71) !important;
+  border-radius: 6px !important;
+  border: 1px solid var(--Primary, #545f71) !important;
+  background: var(--White, #fff) !important;
+}
+
+.inputFieldDiv {
+  margin: 1rem 0;
+}
+
+.sidebarMenu {
+  padding: 0.8rem 0.5rem 0.8rem 1rem;
+  cursor: pointer;
+  color: #727375;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: -0.32px;
+}
+
+.activeSidebarMenu {
+  height: 52px;
+  border-radius: 8px;
+  background: var(--Tertiary, #eef1f4);
+  padding: 0.8rem 0.5rem 0.8rem 1rem;
+  color: #6c8372;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 22px;
+  letter-spacing: -0.32px;
+}
+
+.formLabel {
+  /* color: var(--Primary, #545F71);
+  font-family: Inter; */
+  color: #727375;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 19px;
+  letter-spacing: -0.28px;
+}
+
+/* .formInput{
+border-radius: 6px;
+border: 1px solid var(--Primary, #545F71);
+background: var(--White, #FFF);
+} */
+.detailsBackColor{
+  background-color: #f5f5f5;
+  border-radius: 16px;
+  padding: 1%;
+}
+
+.customBackground{
+  border-radius: 16px;
+background: #F5F5F5;
+padding: 1rem;
+}
+
+
+.customerActiveStatus {
+  color: #4bd20b;
+  text-align: center;
+  font-family: Montserrat;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  padding: 5px 16px;
+  border-radius: 16px;
+  background: rgba(82, 255, 0, 0.08);
+}
+
+.customerDeactiveStatus {
+  color: #f44336;
+  text-align: center;
+  font-family: Montserrat;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  padding: 5px 16px;
+  border-radius: 16px;
+  background: rgba(244, 67, 54, 0.04);
+}
+
+.activeGenderBtn {
+  color: var(--Primary, #545F71); 
+  border-radius: 6px;
+  border: 1px solid var(--Primary, #545F71);
+  background: var(--White, #FFF);
+  width: 201px;
+    height: 48px;
+    padding: 12px;
+    gap: .75rem;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-right: 1.4rem;
+  }
+  
+
+.customerDetailsCard {
+  border-radius: 16px;
+  border: 1px solid #dbdbdb;
+  background: #fff;
+  padding: 1.5rem;
+}
+
+.upcomingClasesCard {
+  padding: 1.5rem 1.5rem 1rem 1.5rem;
+  border-radius: 16px;
+  border: 1px solid #dbdbdb;
+  background: #fff;
+}
+
+.customerPic {
+  margin-right: 1rem;
+  border-radius: 50%;
+}
+
+.errorText {
+  /* color: rgb(211, 47, 47);
+  font-size: 0.75rem;
+  line-height: 1.66;
+  letter-spacing: 0.03333em;
+  margin-top: 0.5rem; */
+  margin: 0;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.5;
+    display: block;
+    font-size: 16px;
+    font-weight: 400;
+    color: #d32f2f;
+}
+
+.mobileSidebar {
+  width: 200px;
+}
+
+.contentPage {
+  width: calc(100vw - 225px);
+  /* height: calc(100vh - 64px); */
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+
+.modalContainer {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 20px;
+  outline: none;
+  border-radius: 8px;
+  width: 50%;
+}
+
+.categoryImagesDiv {
+  position: relative;
+  width: 100%;
+  max-height: 150px;
+}
+
+.MuiFormGroup-root {
+  justify-content: flex-start;
+}
+
+.dayBtn{
+  margin-right: 1rem;
+}
+
+/* .css-6s1xft-MuiGrid-root > .MuiGrid-item {
+ padding-top: 0;
+} */
+
+.customSimplecarousel .carousel-item{
+  height: 370px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.classScheduleButton{
+  padding: 15px 14px;
+  border-radius: 8px;
+  border: 1px solid #bcbcbc;
+  background: #fff;
+}
+.classScheduleButton:hover{
+  border: 1px solid #000000;
+  cursor: pointer;
+}
+.classScheduleButton h6{
+  color: #919191;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.statusDiv{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.activeStatus{
+  color: green;
+  border-color: green;
+  background-color: green;
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  border: 2px solid;
+  display: block;
+}
+
+.inactiveStatus{
+  color: red;
+  border-color: red;
+  background-color: red;
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  border: 2px solid;
+  display: block;
+}
+
+.pendingStatus{
+  color: #FFC225;
+  border-color: #FFC225;
+  background-color: #FFC225;
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  border: 2px solid;
+  display: block;
+}
+
+@media only screen and (max-width: 600px) {
+  .contentPage {
+    width: 100vw;
+    height: calc(100vh - 56px);
+  }
+  .customerDetailsCard {
+    margin-bottom: 1rem;
+    margin-right: 0;
+  }
+  .globalSpacing {
+    padding: 1rem;
+  }
+}
